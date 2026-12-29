@@ -1,0 +1,53 @@
+diff --git a/source/ds/arm7/comms_ds7.c b/source/ds/arm7/comms_ds7.c
+index fdd2ae4..f5f9747 100644
+--- a/source/ds/arm7/comms_ds7.c
++++ b/source/ds/arm7/comms_ds7.c
+@@ -39,7 +39,7 @@
+  ***********************************************************************/
+ 
+ #define FIFO_MAXMOD 7
+-#define FIFO_SIZE 256
++#define FIFO_SIZE 1024
+ 
+ #define MAX_DATAMSG_SIZE 32
+ 
+@@ -53,8 +53,8 @@ mm_byte mmFifo[FIFO_SIZE];
+ 
+ // Read/Write queue positions in the FIFO
+ // These must be able to contain FIFO_SIZE
+-volatile mm_byte mmFifoPositionRQ;
+-volatile mm_byte mmFifoPositionWQ;
++volatile mm_hword mmFifoPositionRQ;
++volatile mm_hword mmFifoPositionWQ;
+ 
+ static mm_word mmFifoChannel;
+ 
+diff --git a/source/ds/arm7/main_ds7.c b/source/ds/arm7/main_ds7.c
+index 5606ea9..12fe715 100644
+--- a/source/ds/arm7/main_ds7.c
++++ b/source/ds/arm7/main_ds7.c
+@@ -197,11 +197,16 @@ void mmInit7(void)
+ }
+ 
+ // Routine function
++static volatile mm_byte mm_frame_busy;
++
+ void mmFrame(void)
+ {
+     if (mmIsInitialized())
+     {
+         mmMixerPre(); // critical timing
++        if (mm_frame_busy) // entered again from its own timer: the outer one goes on
++            return;
++        mm_frame_busy = 1;
+         REG_IME = 1;
+         mmUpdateEffects(); // update sound effects
+         mmPulse(); // update module playback
+@@ -210,6 +215,7 @@ void mmFrame(void)
+     }
+ 
+     mmProcessComms();
++    mm_frame_busy = 0;
+ }
+ 
+ // Forward event to arm9

@@ -1,0 +1,10 @@
+build/
+dist/
+*.nds
+*.elf
+*.tmp
+sdroot/
+sdroot.img
+sdroot.img.idx
+assets_test/
+__pycache__/

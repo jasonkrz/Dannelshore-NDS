@@ -1,0 +1,3 @@
+# packed files go on the cartridge byte for byte
+nitrofs/** -text
+*.sh text eol=lf
