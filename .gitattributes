@@ -1,3 +1,4 @@
 # packed files go on the cartridge byte for byte
 nitrofs/** -text
 *.sh text eol=lf
+/dannelshore.nds filter=lfs diff=lfs merge=lfs -text

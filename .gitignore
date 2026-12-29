@@ -1,6 +1,7 @@
 build/
 dist/
 *.nds
+!/dannelshore.nds
 *.elf
 *.tmp
 sdroot/
