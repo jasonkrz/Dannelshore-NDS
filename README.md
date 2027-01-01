@@ -14,24 +14,58 @@ Build a roster of heroes and agents of chaos from eight classes (yes, you can pl
 
 The whole adventure plays offline on your Nintendo DS.
 
-<p align="center"><img width="400" alt="Sir Emberfoot retelling this legendary tale" src="screenshots/emberfoot.png" />
+<p align="center"><img width="512" alt="Sir Emberfoot retelling this legendary tale" src="screenshots/emberfoot.gif" /></p>
 
 # Screenshots
+
+### Boss fights on both screens
+
+<p align="center"><img alt="A Samurai fighting the Legendary Black Dragon, with the boss's health and next attack on the touch screen" src="screenshots/wyrm.gif" width="820px" /></p>
+
 <table>
 <tr>
-<td><img alt="A masked calico cat in Prowler's Downs" src="screenshots/cats.png" width="256px" /></td>
-<td><img alt="Grudgefrost readying a Slam" src="screenshots/grudgefrost.png" width="256px" /></td>
-<td><img alt="The Samurai's corner of the skill tree" src="screenshots/skills.png" width="256px" /></td>
+<td align="center"><img alt="A Druid casting at Manon, a red dragon" src="screenshots/manon.gif" width="400px" /><br><sub>Manon's Roost</sub></td>
+<td align="center"><img alt="A Barbarian with a burning sword fighting Rexton" src="screenshots/rexton.gif" width="400px" /><br><sub>Rexton, on Wyvern's Perch</sub></td>
 </tr>
 <tr>
-<td><img alt="Frostwick, and the hero page" src="screenshots/frostwick.png" width="256px" /></td>
-<td><img alt="Infernal Riders in the Shifting Dunes" src="screenshots/dunes.png" width="256px" /></td>
-<td><img alt="A dungeon floor in the Wyrm Depths" src="screenshots/dungeon.png" width="256px" /></td>
+<td align="center"><img alt="A Barbarian fighting the Corrupted Skelegon at sunset" src="screenshots/skelegon.gif" width="400px" /><br><sub>The Corrupted Skelegon, in the Sunbaked Arena</sub></td>
+<td align="center"><img alt="A Samurai fighting Foreberion in a thunderstorm" src="screenshots/foreberion.gif" width="400px" /><br><sub>Foreberion, on Greyrock Summit</sub></td>
 </tr>
 <tr>
-<td><img alt="Ancient Blue Turtles on Tidepool Coast" src="screenshots/coast.png" width="256px" /></td>
-<td><img alt="Fishing in Gullhaven" src="screenshots/fishing.png" width="256px" /></td>
-<td><img alt="Mining a seam" src="screenshots/mining.png" width="256px" /></td>
+<td align="center"><img alt="A Druid between a white yeti and a lycanthrope" src="screenshots/yeti.gif" width="400px" /><br><sub>A white yeti and a lycanthrope share Frostfang Den</sub></td>
+<td align="center"><img alt="A Necromancer raising skeletons against the Lich" src="screenshots/lich.gif" width="400px" /><br><sub>A Necromancer's skeletons against the Lich</sub></td>
+</tr>
+</table>
+
+### Story films
+
+<p align="center"><img alt="A paper canyon pops up from Sir Emberfoot's book and becomes Outlaw's Pass" src="screenshots/film.gif" width="512px" /><br><sub>From the first film: Outlaw's Pass</sub></p>
+
+### Your hero
+
+<table>
+<tr>
+<td align="center"><img alt="Armour sets in the wardrobe, each worn by the hero" src="screenshots/wardrobe.gif" width="400px" /><br><sub>The wardrobe</sub></td>
+<td align="center"><img alt="The skill web zooming out from skills to a sword-shaped constellation" src="screenshots/skills.gif" width="400px" /><br><sub>The skill web</sub></td>
+</tr>
+</table>
+
+<p align="center"><img alt="A level 86 Druid in the Forgotten Herb Garden, with the hero page on the touch screen" src="screenshots/hero.png" width="820px" /><br><sub>The hero page</sub></p>
+
+### Everything else
+
+<table>
+<tr>
+<td align="center"><img alt="A hero riding one mount after another through the Kingdom of Peridot" src="screenshots/mounts.gif" width="400px" /><br><sub>Mounts</sub></td>
+<td align="center"><img alt="Riding a mammoth through Frostwick during Frostfall" src="screenshots/frostfall.gif" width="400px" /><br><sub>Frostfall in Frostwick</sub></td>
+</tr>
+<tr>
+<td align="center"><img alt="A pumpkin-headed hero in Oakhaven on Mischief Night" src="screenshots/mischief.gif" width="400px" /><br><sub>Mischief Night in Oakhaven</sub></td>
+<td align="center"><img alt="Two teams of pets battling" src="screenshots/pets.gif" width="400px" /><br><sub>Pet battles</sub></td>
+</tr>
+<tr>
+<td align="center"><img alt="A hero at home on the croft" src="screenshots/croft.gif" width="400px" /><br><sub>Your own croft</sub></td>
+<td align="center"><img alt="The world map around Cresthill" src="screenshots/map.png" width="400px" /><br><sub>The world map</sub></td>
 </tr>
 </table>
 
