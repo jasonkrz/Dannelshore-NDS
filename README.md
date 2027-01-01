@@ -24,15 +24,15 @@ The whole adventure plays offline on your Nintendo DS.
 
 <table>
 <tr>
-<td align="center"><img alt="A Druid casting at Manon, a red dragon" src="screenshots/manon.gif" width="400px" /><br><sub>Manon's Roost</sub></td>
+<td align="center"><img alt="A Druid with butterfly wings casting at Manon, a red dragon" src="screenshots/manon.gif" width="400px" /><br><sub>Manon's Roost</sub></td>
 <td align="center"><img alt="A Barbarian with a burning sword fighting Rexton" src="screenshots/rexton.gif" width="400px" /><br><sub>Rexton, on Wyvern's Perch</sub></td>
 </tr>
 <tr>
-<td align="center"><img alt="A Barbarian fighting the Corrupted Skelegon at sunset" src="screenshots/skelegon.gif" width="400px" /><br><sub>The Corrupted Skelegon, in the Sunbaked Arena</sub></td>
-<td align="center"><img alt="A Samurai fighting Foreberion in a thunderstorm" src="screenshots/foreberion.gif" width="400px" /><br><sub>Foreberion, on Greyrock Summit</sub></td>
+<td align="center"><img alt="A Barbarian in a crown and gown fighting the Corrupted Skelegon at sunset" src="screenshots/skelegon.gif" width="400px" /><br><sub>The Corrupted Skelegon, in the Sunbaked Arena</sub></td>
+<td align="center"><img alt="A fox-eared Samurai fighting Foreberion in a thunderstorm" src="screenshots/foreberion.gif" width="400px" /><br><sub>Foreberion, on Greyrock Summit</sub></td>
 </tr>
 <tr>
-<td align="center"><img alt="A Druid between a white yeti and a lycanthrope" src="screenshots/yeti.gif" width="400px" /><br><sub>A white yeti and a lycanthrope share Frostfang Den</sub></td>
+<td align="center"><img alt="A Druid in a bunny costume fighting a lycanthrope" src="screenshots/yeti.gif" width="400px" /><br><sub>A lycanthrope in Frostfang Den</sub></td>
 <td align="center"><img alt="A Necromancer raising skeletons against the Lich" src="screenshots/lich.gif" width="400px" /><br><sub>A Necromancer's skeletons against the Lich</sub></td>
 </tr>
 </table>
@@ -56,22 +56,22 @@ The whole adventure plays offline on your Nintendo DS.
 
 <table>
 <tr>
-<td align="center"><img alt="A hero riding one mount after another through the Kingdom of Peridot" src="screenshots/mounts.gif" width="400px" /><br><sub>Mounts</sub></td>
+<td align="center"><img alt="A pink-haired hero riding one mount after another through the Kingdom of Peridot" src="screenshots/mounts.gif" width="400px" /><br><sub>Mounts</sub></td>
 <td align="center"><img alt="Riding a mammoth through Frostwick during Frostfall" src="screenshots/frostfall.gif" width="400px" /><br><sub>Frostfall in Frostwick</sub></td>
 </tr>
 <tr>
-<td align="center"><img alt="A pumpkin-headed hero in Oakhaven on Mischief Night" src="screenshots/mischief.gif" width="400px" /><br><sub>Mischief Night in Oakhaven</sub></td>
+<td align="center"><img alt="A witch in Oakhaven on Mischief Night" src="screenshots/mischief.gif" width="400px" /><br><sub>Mischief Night in Oakhaven</sub></td>
 <td align="center"><img alt="Two teams of pets battling" src="screenshots/pets.gif" width="400px" /><br><sub>Pet battles</sub></td>
 </tr>
 <tr>
-<td align="center"><img alt="A hero at home on the croft" src="screenshots/croft.gif" width="400px" /><br><sub>Your own croft</sub></td>
+<td align="center"><img alt="A hero in a frog raincoat at home on the croft" src="screenshots/croft.gif" width="400px" /><br><sub>Your own croft</sub></td>
 <td align="center"><img alt="The world map around Cresthill" src="screenshots/map.png" width="400px" /><br><sub>The world map</sub></td>
 </tr>
 </table>
 
 # What's in it
 
-* **Eight classes**, four subclasses each: Barbarian, Samurai, Hunter, Tinkerer, Homesteader, Druid, Necromancer and Mob. (Yes, you can play as the monster.)
+* **Eight classes**, Barbarian, Samurai, Hunter, Homesteader, Druid, Necromancer, and two *secret* classes. Each with four subclasses.
 * **160 zones and more than 800 quests**, with story films along the way
 * **Dungeons and bosses**, with harder modes and an endless one
 * **A farm of your own**, and mining, fishing, herbs, logging, trapping and crafting
